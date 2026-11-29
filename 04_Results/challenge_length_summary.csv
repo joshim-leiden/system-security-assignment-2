@@ -1,0 +1,25 @@
+Challenge_Length,XOR_Count,Model,Mean_Accuracy,Std_Accuracy,Mean_Training_Time,Attack_Success_Rate
+32,1,LR Transformed,99.64,0.16,0.04,100.0
+32,1,MLP Transformed,98.58,0.13,5.62,100.0
+32,2,LR Transformed,56.96,4.13,0.01,0.0
+32,2,MLP Transformed,96.88,0.29,5.06,100.0
+32,3,LR Transformed,56.6,2.33,0.01,0.0
+32,3,MLP Transformed,95.2,0.24,5.87,100.0
+32,4,LR Transformed,50.12,0.31,0.01,0.0
+32,4,MLP Transformed,54.4,1.82,6.21,0.0
+64,1,LR Transformed,99.49,0.12,0.05,100.0
+64,1,MLP Transformed,97.26,0.41,6.52,100.0
+64,2,LR Transformed,50.68,2.32,0.02,0.0
+64,2,MLP Transformed,95.69,0.21,5.46,100.0
+64,3,LR Transformed,53.18,3.54,0.02,0.0
+64,3,MLP Transformed,84.12,2.85,12.84,0.0
+64,4,LR Transformed,49.95,1.5,0.02,0.0
+64,4,MLP Transformed,50.41,1.1,5.12,0.0
+128,1,LR Transformed,99.56,0.05,0.06,100.0
+128,1,MLP Transformed,96.96,0.17,7.83,100.0
+128,2,LR Transformed,51.01,1.74,0.03,0.0
+128,2,MLP Transformed,92.94,0.44,8.82,0.0
+128,3,LR Transformed,51.94,2.02,0.04,0.0
+128,3,MLP Transformed,51.51,1.27,4.64,0.0
+128,4,LR Transformed,50.25,0.16,0.03,0.0
+128,4,MLP Transformed,50.18,0.15,4.97,0.0

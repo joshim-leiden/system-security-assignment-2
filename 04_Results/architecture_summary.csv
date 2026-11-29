@@ -1,0 +1,25 @@
+PUF_Architecture,Model,Features,Mean_Accuracy,Std_Accuracy,Mean_Training_Time,Mean_Majority_Baseline,Attack_Success_Rate
+2-XOR Arbiter PUF,LR,Raw,53.69,0.87,0.03,52.0,0.0
+2-XOR Arbiter PUF,LR,Transformed,50.68,2.32,0.02,52.0,0.0
+2-XOR Arbiter PUF,MLP,Raw,53.28,1.29,3.36,52.0,0.0
+2-XOR Arbiter PUF,MLP,Transformed,95.93,0.24,5.21,52.0,100.0
+Arbiter PUF,LR,Raw,51.44,1.51,0.07,50.38,0.0
+Arbiter PUF,LR,Transformed,99.49,0.12,0.05,50.38,100.0
+Arbiter PUF,MLP,Raw,51.5,0.53,4.42,50.38,0.0
+Arbiter PUF,MLP,Transformed,97.2,0.52,5.49,50.38,100.0
+Bistable Ring PUF,LR,Raw,99.38,0.08,0.06,52.33,100.0
+Bistable Ring PUF,LR,Transformed,52.07,2.7,0.02,52.33,0.0
+Bistable Ring PUF,MLP,Raw,97.42,0.13,4.49,52.33,100.0
+Bistable Ring PUF,MLP,Transformed,87.4,0.63,8.14,52.33,0.0
+Feed-Forward PUF,LR,Raw,62.23,4.76,0.06,62.1,0.0
+Feed-Forward PUF,LR,Transformed,62.1,4.85,0.02,62.1,0.0
+Feed-Forward PUF,MLP,Raw,61.23,5.62,3.18,62.1,0.0
+Feed-Forward PUF,MLP,Transformed,65.02,2.83,4.3,62.1,0.0
+Interpose PUF,LR,Raw,54.98,1.78,0.05,52.25,0.0
+Interpose PUF,LR,Transformed,52.55,2.54,0.02,52.25,0.0
+Interpose PUF,MLP,Raw,53.22,1.34,3.38,52.25,0.0
+Interpose PUF,MLP,Transformed,82.49,0.24,10.7,52.25,0.0
+Lightweight Secure PUF,LR,Raw,50.44,2.13,0.05,50.93,0.0
+Lightweight Secure PUF,LR,Transformed,50.02,0.78,0.02,50.93,0.0
+Lightweight Secure PUF,MLP,Raw,50.99,0.51,5.56,50.93,0.0
+Lightweight Secure PUF,MLP,Transformed,56.89,5.5,10.83,50.93,0.0

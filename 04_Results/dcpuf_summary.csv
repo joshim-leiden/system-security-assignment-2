@@ -1,0 +1,7 @@
+DC Level,Model,Mean_Accuracy,Std_Accuracy,Mean_Full_Response_Accuracy,Mean_Majority_Baseline,Mean_Training_Time
+10,LR,50.11,0.14,0.0,49.93,0.87
+10,MLP,49.96,0.15,0.0,49.93,2.49
+25,LR,50.04,0.02,0.0,50.09,0.83
+25,MLP,49.99,0.06,0.0,50.09,2.49
+50,LR,49.88,0.08,0.0,49.99,0.82
+50,MLP,50.02,0.15,0.0,49.99,2.44

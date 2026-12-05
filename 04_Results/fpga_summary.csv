@@ -1,0 +1,5 @@
+Model,Features,Mean_Accuracy,Std_Accuracy,Mean_Training_Time,Mean_Majority_Baseline,Attack_Success_Rate
+LR,Raw,51.16,0.09,0.05,51.62,0.0
+LR,Transformed,50.74,0.9,0.02,51.62,0.0
+MLP,Raw,50.78,0.95,3.68,51.62,0.0
+MLP,Transformed,52.93,0.65,4.97,51.62,0.0
